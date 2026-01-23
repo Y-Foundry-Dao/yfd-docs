@@ -3,31 +3,31 @@ layout: default
 title: Setup YFD Docs
 nav_order: 5
 has_children: false
-parent: Work Locally
+parent: Work Locally: Prerequisites
 grand_parent: Contribute
 last_modified_date: 2022-10-31
 ---
 
 # Setup the `YFD-Docs` Development Environment
 
+Start here after completing [Work Locally: Prerequisites](/docs/_info/contribute/setup-yfd-docs).
+
 ## Downloading the Docs Repo
 
 ## Github Desktop
 ### Cloning the Repository
 
-1. Something  testing testing again update dammit
-    - Connect to the `https://github.com/Y-Foundry-DAO/` repository
-    - Filter Repositories by `yfd-docs`
+1. In GitHub Desktop, go to **File** > **Clone Repository**.
+2. Choose the **URL** tab and paste `https://github.com/Y-Foundry-DAO/yfd-docs`.
+3. Select a local folder and click **Clone**.
 
-1. Clone `yfd-docs`
+![GitHub Desktop file menu](https://docs.github.com/assets/cb-100285/images/help/desktop/mac-file-menu.png)
 
-1. Change Branch
-    - Create New Branch
-    - Give Branch a Name
-    - Publish Branch
+4. Click **Current Branch** > **New Branch**, name it, and **Publish branch**.
+5. Click **Open in Visual Studio Code** and choose **Trust the Authors**.
 
-1. Click `Open in Visual Studio Code`
-    - Choose `Trust the Authors`
+Branching overview:
+https://docs.github.com/en/get-started/quickstart/github-flow
 
 ### Building the Docker Image + Container
 
