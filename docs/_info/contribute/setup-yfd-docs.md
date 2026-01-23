@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Setting Up Docs Locally
+title: Work Locally: Prerequisites
 nav_order: 1
 parent: Contribute
 has_children: false
@@ -8,7 +8,7 @@ has_toc: false
 last_modified_date: 2022-11-05
 ---
 
-# Setup A Local Documentation Environment
+# Work Locally: Prerequisites
 
 If you would like to help contribute to this documentation.  
 
@@ -91,26 +91,36 @@ Follow the steps below to setup a local working environment.
 
 ## Github Desktop
 
-WIP
-{: .label .label-blue}
+Use GitHub Desktop for the easiest onboarding flow.
 
-## Downloading the Docs Repo
+### Install and sign in
 
-### Cloning the Repository
+1. Install GitHub Desktop: https://desktop.github.com/
+2. Sign in to GitHub in GitHub Desktop.
 
-1. Sign-in to Github Desktop 
-    - Connect to the `https://github.com/Y-Foundry-DAO/` repository
-    - Filter Repositories by `yfd-docs`
+![GitHub Desktop sign in](https://docs.github.com/assets/cb-62452/images/help/desktop/sign-in-github.png)
 
-1. Clone `yfd-docs`
+### Clone the yfd-docs repo
 
-1. Change Branch
-    - Create New Branch
-    - Give Branch a Name
-    - Publish Branch
+1. In GitHub Desktop, go to **File** > **Clone Repository**.
+2. Choose the **URL** tab and paste `https://github.com/Y-Foundry-DAO/yfd-docs`.
+3. Select a local folder and click **Clone**.
 
-1. Click `Open in Visual Studio Code`
-    - Choose `Trust the Authors`
+![GitHub Desktop file menu](https://docs.github.com/assets/cb-100285/images/help/desktop/mac-file-menu.png)
+
+### Create a working branch
+
+1. Click **Current Branch** > **New Branch**.
+2. Name the branch (example: `docs-setup-improvements`).
+3. Click **Publish branch** when prompted.
+
+For a quick overview of branching, see:
+https://docs.github.com/en/get-started/quickstart/github-flow
+
+### Open in VS Code
+
+1. Click **Open in Visual Studio Code**.
+2. Choose **Trust the Authors** when prompted.
 </div>
 </section>
   <section id="vscode" class="tab-panel">
@@ -199,4 +209,8 @@ WIP
 > Thanks to Bill Raymond for the guide to build a working Docker Jekyll Github Pages Image
 >
 > `https://github.com/BillRaymond/my-jekyll-docker-website`
+
+## Next step
+
+Continue with the full setup guide: [Setup YFD Docs](/docs/_info/contribute/local/setup-yfd-wiki)
 </div>
