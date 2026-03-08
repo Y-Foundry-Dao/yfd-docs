@@ -1,0 +1,14 @@
+.site-logo {
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 50px; /* Adjust based on your logo dimensions */
+  width: 200px; /* Adjust based on your logo dimensions */
+}
+
+[data-theme="dark"] .site-logo {
+  background-image: url('/assets/images/horizontal_logo_orange-white.png');
+}
+
+[data-theme="light"] .site-logo {
+  background-image: url('/assets/images/horizontal_logo_orange-black.png');
+}

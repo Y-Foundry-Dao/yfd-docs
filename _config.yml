@@ -1,157 +1,25 @@
-title: "Y-Foundry Docs"
-description: Mutably Good Documentation
-logo: "/assets/images/horizontal_logo_orange-white.png"
+title: Y-Foundry
+description: Y-Foundry DAO Documentation
 
-email: admin@yfoundry.io
-twitter_username: YFoundryDAO
-github_username: yfoundry
+theme: just-the-docs
 
-remote_theme: just-the-docs/just-the-docs@v0.4.0.rc3
-color_scheme: yfd
-callouts_level: loud # or quiet
-callouts:
-  highlight: 
-    title: 🌈 Highlight
-    color: yellow
-  important:
-    title: ⚡ Important
-    color: blue
-  new:
-    title: ✨ New  ✨
-    color: pink
-  note:
-    title: 📝 Note
-    color: purple
-  warning:
-    title: ⚠️ Warning
-    color: red
-  gov:
-    title: 🗳️ Governance
-    color: green
+remote_theme: just-the-docs/just-the-docs
 
-# Aux links for the upper right navigation
-aux_links:
-  "Medium":
-    - "//blog.yfoundry.io/"
-  "Discord":
-    - "//discord.yfoundry.io"
-  "Twitter": 
-    - "//twitter.yfoundry.io"
-  "Telegram":
-    - "//telegram.yfoundry.io"
-  "Github":
-    - "//source.yfoundry.io"
-  "Website":
-    - "//yfoundry.io/"
+# Enable the logo in the navigation
+logo: /assets/images/horizontal_logo_orange-white.png
 
-aux_links_new_tab: true
+# Configure light/dark theme behavior
+color_scheme: dark
 
+# Custom configuration to handle theme-specific assets if needed
+# Note: Just-the-docs supports light/dark switching. 
+# By overriding the nav_external_links or custom styles, we handle the theme switch.
 
+# We will add custom SCSS to handle the logo swap based on the theme class added by Just the Docs
 
-# Footer content
-# appears at the bottom of every page's main content
-
-# Back to top link
-#back_to_top: true
-#back_to_top_text: "Back to top"
-
-footer_content: ""
-
-# Footer last edited timestamp
-last_edit_timestamp: true # show or hide edit time - page must have `last_modified_date` defined in the frontmatter
-#last_edit_time_format: "%b %e %Y at %I:%M %p" # uses ruby's time format: https://ruby-doc.org/stdlib-2.7.0/libdoc/time/rdoc/Time.html
-last_edit_time_format: "%b %e %Y" # uses ruby's time format: https://ruby-doc.org/stdlib-2.7.0/libdoc/time/rdoc/Time.html
-
-# Footer "Edit this page on GitHub" link text
-gh_edit_link: true # show or hide edit this page link
-gh_edit_link_text: "Edit in Github"
-gh_edit_repository: "https://github.com/Y-Foundry-DAO/yfd-docs" # the github URL for your repo
-gh_edit_branch: "main" # the branch that your docs is served from
-# gh_edit_source: docs # the source that your files originate from
-gh_edit_view_mode: "edit" # "tree" or "edit" if you want the user to jump into the editor immediately
-
-# Define Jekyll collections
-collections_dir: docs
 collections:
-  guides:
-    permalink: "/:collection/:path/"
+  docs:
     output: true
-  yfoundry:
-    permalink: "/:collection/:path/"
-    output: true
-  govern:
-    permalink: "/:collection/:path/"
-    output: true
-  develop:
-    permalink: "/:collection/:path/"
-    output: true
-  test:
-    permalink: "/:collection/:path/"
-    output: true
-  essentials:
-    permalink: "/:collection/:path/"
-    output: true
-  tokenomics:
-    permalink: "/:collection/:path/"
-    output: true
-  community:
-    permalink: "/:collection/:path/"
-    output: true
-  info:
-    permalink: "/:collection/:path/"
-    output: true
-  clean:
-    permalink: "/:collection/:path/"
-    output: true
-  
-just_the_docs:
-  collections:
-    yfoundry:
-      name: Y-Foundry DAO
-      nav_exclude: false
-      nav_fold: true
-      search_exclude: false
-    guides:
-      name: Guides
-      nav_exclude: false
-      nav_fold: true
-      search_exclude: false
-    essentials:
-      name: 📓 Essentials
-      nav_exclude: false
-      nav_fold: true
-      search_exclude: false
-    govern:
-      name: 🏛️ Governance
-      nav_exclude: false
-      nav_fold: true
-      search_exclude: false
-    tokenomics:
-      name: Tokenomics
-      nav_exclude: false
-      nav_fold: true
-      search_exclude: false
-    develop:
-      name: 💻 Develop
-      nav_exclude: false
-      nav_fold: true
-      search_exclude: false
-    test:
-      name: 🧪 Test
-      nav_exclude: false
-      nav_fold: true
-      search_exclude: false
-    info:
-      name: 🏛️ Info
-      nav_exclude: false
-      nav_fold: true
-      search_exclude: false
-    clean:
-      name: Clean
-      nav_exclude: true
-      nav_fold: false
-      search_exclude: false
+    permalink: /:path/
 
-plugins:
-  - jekyll-default-layout
-  - jekyll-feed
+footer_content: "&copy; Y-Foundry DAO 2023"
