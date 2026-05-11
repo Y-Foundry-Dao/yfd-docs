@@ -24,6 +24,33 @@ WIP
 
 Proposals are Instantiated in the Forge
 
+## Proposal and Funding Flow
+
+{: .gov-title }
+> Community members propose and fund an initiative, then the accepted proposal pays the recipient who completes the work.
+
+<div class="code-example" markdown="1">
+
+| Actor | Action | Outcome |
+|:------|:-------|:--------|
+| Community proposer | Creates a proposal and defines the initiative | The initiative enters governance review |
+| Funders and builders | Review, vote, and fund the proposal | The accepted initiative receives committed support |
+| Recipient | Completes the approved initiative | The proposal payout is released to the recipient |
+
+```text
+Community proposer
+        |
+        | propose + fund
+        v
+Approved initiative
+        |
+        | payout
+        v
+Recipient / builder / funder
+```
+
+</div>
+
 ### Proposal Types
 #### Governance
 
