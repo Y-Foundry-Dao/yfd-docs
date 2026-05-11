@@ -4,6 +4,18 @@
 
 <script>
 const toggleDarkMode = document.querySelector('.js-toggle-dark-mode');
+const siteLogo = document.querySelector('.site-logo');
+const darkThemeLogo = '{{ "/assets/images/horizontal_logo_orange-white.png" | relative_url }}';
+const lightThemeLogo = '{{ "/assets/images/horizontal_logo_orange-black.png" | relative_url }}';
+
+function syncLogoForTheme() {
+  if (!siteLogo) return;
+
+  const logo = jtd.getTheme() === 'light' ? lightThemeLogo : darkThemeLogo;
+  siteLogo.style.backgroundImage = `url("${logo}")`;
+}
+
+syncLogoForTheme();
 
 jtd.addEvent(toggleDarkMode, 'click', function(){
   if (jtd.getTheme() === 'light') {
@@ -13,5 +25,7 @@ jtd.addEvent(toggleDarkMode, 'click', function(){
     jtd.setTheme('light');
     toggleDarkMode.textContent = 'Switch to Dark Theme';
   }
+
+  syncLogoForTheme();
 });
 </script>
