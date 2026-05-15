@@ -9,6 +9,16 @@ last_modified_date: 2022-10-27
 
 # 💸 Proposal Funding
 
+![Simple infographic showing the proposal and funding flow](/assets/images/figure/proposal-funding-simple.svg)
+
+{: .note }
+> Quick view: one community member acts as the proposer, the community helps fund the initiative, and milestone payouts go to the builder once progress is approved.
+
+## Simple proposal and funding flow
+
+1. A proposer brings an idea to the community as an initiative.
+2. Community members who want to support the work can help fund it.
+3. The builder or approved recipient receives payouts as milestones are completed.
 
 WIP
 {: .label .label-blue}
