@@ -13,6 +13,8 @@ last_modified_date: 2022-10-27
 WIP
 {: .label .label-blue}
 
+![Proposal and funding process](/assets/images/figure/proposal-funding-process.svg)
+
 ### How to Fund a Proposal
 Users who lock $YFD in the Forge Contract become a member of the Boule.
 #### Benefits & Responsibilities of the Boule
